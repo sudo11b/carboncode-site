@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Android Beta — UTCal</title>
+    <meta name="description" content="Help test UTCal for Android before it launches on Google Play.">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="stylesheet" href="/assets/style.css?v=7">
+</head>
+<body>
+<!-- @header current=apps -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="brand" href="/" aria-label="CarbonCode home"><svg width="22" height="22" viewBox="0 0 200 200" aria-hidden="true"><polygon points="180,100 140,169.28 60,169.28 20,100 60,30.72 140,30.72" fill="none" stroke="#E83A0A" stroke-width="14" stroke-linejoin="round"/><circle cx="100" cy="100" r="20" fill="#E83A0A"/></svg><span class="brand-word">Carbon<span class="cc">Code</span></span></a>
+        <nav class="site-nav" aria-label="Main">
+            <a href="/#apps" aria-current="page">Apps</a>
+            <a href="/websites/">Websites</a>
+            <a href="/about.html">About</a>
+            <a class="nav-cta" href="/websites/#contact">Start a project</a>
+        </nav>
+    </div>
+</header>
+<!-- /@header -->
+<!-- @appbar utcal -->
+<nav class="app-bar" aria-label="UTCal">
+    <a class="app-bar-name" href="/utcal/">UTCal</a>
+    <a href="/utcal/privacy.html">Privacy</a>
+    <a href="/utcal/terms.html">Terms</a>
+    <a href="/utcal/support.html">Support</a>
+</nav>
+<!-- /@appbar -->
+
+    <main id="main" class="wrap">
+        <h1>UTCal for Android: beta testers wanted</h1>
+        <p class="muted">Closed test on Google Play · Free to join</p>
+
+        <p>UTCal is coming to Android. Before Google lets it go public, it has to run as a closed test with at least 12 testers for 14 days. If you have an Android phone and do UT or PAUT work (or just want to help), you can be one of them.</p>
+        <p>You get the full app, including a hands-on trial of every Pro tool. All I ask is that you keep it installed for 14 days and tell me if anything looks wrong.</p>
+
+        <p class="q-notice" id="signed-up">Thanks, you're signed up. Do steps 2 to 4 below on your Android phone.</p>
+        <p class="q-notice" id="signup-error">That didn't go through. Try again, or email <a href="mailto:support.utcal@carboncode.app">support.utcal@carboncode.app</a>.</p>
+
+        <h2>1. Sign up</h2>
+        <div class="card">
+            <form id="beta-form" action="/api/utcal-beta" method="post" novalidate>
+                <p class="q-alert" role="alert" hidden></p>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="b-name">Name</label>
+                        <input class="q-input" id="b-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+                        <p class="q-error" data-error-for="name"></p>
+                    </div>
+                    <div class="field">
+                        <label for="b-email">Google account email</label>
+                        <input class="q-input" id="b-email" name="email" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="200" required aria-describedby="b-email-hint">
+                        <p class="q-hint" id="b-email-hint">The one signed in to Google Play on your Android phone.</p>
+                        <p class="q-error" data-error-for="email"></p>
+                    </div>
+                </div>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="b-work">What do you inspect?<span class="opt">optional</span></label>
+                        <input class="q-input" id="b-work" name="work" type="text" maxlength="200" placeholder="Pipe welds, PAUT, structural">
+                    </div>
+                    <div class="field">
+                        <label for="b-phone">Phone model<span class="opt">optional</span></label>
+                        <input class="q-input" id="b-phone" name="phone" type="text" maxlength="80" placeholder="Pixel 8, Galaxy S24">
+                    </div>
+                </div>
+                <div class="q-trap" aria-hidden="true">
+                    <label for="b-website">Leave this empty</label>
+                    <input id="b-website" name="company_website" type="text" tabindex="-1" autocomplete="off">
+                </div>
+                <div class="q-submit">
+                    <button class="btn btn-primary" type="submit">Sign me up</button>
+                    <p class="fine muted">I'll email you the links below. Your email is only used for the beta.</p>
+                </div>
+            </form>
+            <div class="q-done" id="beta-done" hidden>
+                <h3 tabindex="-1">You're signed up</h3>
+                <p>Check your email for these links too. Now do steps 2 to 4 on your Android phone.</p>
+            </div>
+        </div>
+
+        <h2>2. Join the tester group</h2>
+        <p>On your phone, signed in to the same Google account, open the group and tap <strong>Join group</strong>. Being in the group is what lets your account into the test.</p>
+        <p><a class="btn btn-ghost" href="https://groups.google.com/g/utcal-android-beta">Join the UTCal tester group</a></p>
+
+        <h2>3. Become a tester</h2>
+        <p>Open the Google Play test page and tap <strong>Become a tester</strong>. If it says you're not eligible, wait a few minutes after joining the group and try again.</p>
+        <p><a class="btn btn-ghost" href="https://play.google.com/apps/testing/com.carboncode.utcal">Become a tester</a></p>
+
+        <h2>4. Install and keep it 14 days</h2>
+        <p>Install UTCal from Google Play. Until it launches, it may show up with a placeholder name ending in "(unreviewed)". Keep it installed for at least 14 days; Google counts that before UTCal can go public.</p>
+        <p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.carboncode.utcal">Get UTCal on Google Play</a></p>
+
+        <h2>Questions and bugs</h2>
+        <p>Email <a href="mailto:support.utcal@carboncode.app">support.utcal@carboncode.app</a> with your phone model and what happened. Screenshots help. The beta collects nothing beyond what's in the <a href="privacy.html">privacy policy</a>; leaving the test is as simple as uninstalling the app and leaving the group.</p>
+    </main>
+
+<script>
+// Sign-up form: checks the two required fields, posts to /api/utcal-beta
+// (functions/api/utcal-beta.js) and swaps the form for a thank-you. Without
+// JavaScript the form still posts and the function redirects to #signed-up.
+(() => {
+    const form = document.getElementById('beta-form');
+    const done = document.getElementById('beta-done');
+    const alertBox = form.querySelector('.q-alert');
+    const button = form.querySelector('button[type="submit"]');
+    const EMAIL_RE = /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[^\s@<>()",;:]{2,}$/;
+    const checks = {
+        name: (v) => v ? '' : 'Add your name.',
+        email: (v) => !v ? 'Add the Google account email you use on your phone.' : EMAIL_RE.test(v) ? '' : 'Check the email address. It should look like name@gmail.com.',
+    };
+    const setError = (name, msg) => {
+        const el = form.elements[name];
+        const slot = form.querySelector(`[data-error-for="${name}"]`);
+        slot.id = `b-err-${name}`;
+        slot.textContent = msg;
+        if (msg) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+    };
+    const validate = () => {
+        let first = null;
+        for (const name of Object.keys(checks)) {
+            const msg = checks[name](form.elements[name].value.trim());
+            setError(name, msg);
+            if (msg && !first) first = form.elements[name];
+        }
+        return first;
+    };
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        alertBox.hidden = true;
+        const bad = validate();
+        if (bad) { bad.focus(); return; }
+        button.disabled = true;
+        button.textContent = 'Signing up…';
+        try {
+            const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+            if (!res.ok) throw new Error(String(res.status));
+            form.hidden = true;
+            done.hidden = false;
+            done.querySelector('h3').focus();
+        } catch {
+            alertBox.textContent = "That didn't go through. Try again in a minute, or email support.utcal@carboncode.app.";
+            alertBox.hidden = false;
+            button.disabled = false;
+            button.textContent = 'Sign me up';
+        }
+    });
+})();
+</script>
+
+<!-- @footer -->
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <div>
+            <a class="brand" href="/"><svg width="22" height="22" viewBox="0 0 200 200" aria-hidden="true"><polygon points="180,100 140,169.28 60,169.28 20,100 60,30.72 140,30.72" fill="none" stroke="#E83A0A" stroke-width="14" stroke-linejoin="round"/><circle cx="100" cy="100" r="20" fill="#E83A0A"/></svg><span class="brand-word">Carbon<span class="cc">Code</span></span></a>
+            <div class="footer-identity">Indie Studio · Veteran Run</div>
+            <p class="footer-tag">Mobile apps that earn a spot on your home screen.</p>
+        </div>
+        <div>
+            <h2>Apps</h2>
+            <ul>
+                <li><a href="/formulapulse/">FormulaPulse</a></li>
+                <li><a href="/usagepro/">UsagePro for Claude</a></li>
+                <li><a href="/utcal/">UTCal</a></li>
+                <li><a href="/darkroom/">DarkRoom</a></li>
+            </ul>
+        </div>
+        <div>
+            <h2>Studio</h2>
+            <ul>
+                <li><a href="/websites/">Website rebuilds</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="https://www.facebook.com/profile.php?id=61564563694055">Facebook</a></li>
+                <li><a href="mailto:tomas@carboncode.app">tomas@carboncode.app</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-copy">© 2026 CarbonCode. Texas, USA.</div>
+</footer>
+<!-- /@footer -->
+</body>
+</html>
