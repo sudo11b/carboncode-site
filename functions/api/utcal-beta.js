@@ -70,9 +70,12 @@ export async function onRequestPost({ request, env }) {
         for (const e of [toTomas, toTester]) console.log(`[utcal-beta] would send:\n${JSON.stringify({ ...e, text: undefined }, null, 2)}\n\n${e.text}`);
         return reply(wantsJson, 200, { ok: true });
     }
+    // Without a Resend key the sign-up still succeeds: the tester's next steps
+    // are on the page, and joining the Google Group is the real record (its
+    // member list). The sign-up is logged so it shows in the Pages function logs.
     if (!env.RESEND_API_KEY) {
-        console.error('[utcal-beta] RESEND_API_KEY is not set');
-        return reply(wantsJson, 503, { error: 'not_configured' });
+        console.warn(`[utcal-beta] RESEND_API_KEY not set, not emailing. Sign-up: ${s.name} <${s.email}> work="${s.work}" phone="${s.phone}"`);
+        return reply(wantsJson, 200, { ok: true, emailed: false });
     }
 
     // Tomas's copy is the record of the sign-up, so it has to go through. The
