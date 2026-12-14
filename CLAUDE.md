@@ -14,6 +14,7 @@ A one-person mobile studio building focused, well-crafted apps for iPhone and Ap
 - **FormulaPulse** — Formula 1 companion for race weekends. Live on the App Store (id6762660256), version 2.0 since 2026-10-15. 2.0's headline feature is **Pit Wall**, a Pro race assistant that writes its answers with Claude (Anthropic); always disclose that wherever Pit Wall is described. Pro: $2.99/mo with a 7-day trial, $24.99/yr with no trial. Session Replay was retired in 2.0; don't mention it. Screens: `assets/screens/fp2-*.jpg`.
 - **UsagePro for Claude** — macOS menu bar + Dock app showing Claude.ai usage limits. Pages at `/usagepro/` (index, privacy, terms, support). Live on the Mac App Store since 2026-10-10: https://apps.apple.com/us/app/usagepro-for-claude/id6817198315?mt=12 . Free download, 7-day trial, then $2.99 one-time Full Unlock. Support: support.usagepro@carboncode.app. Independent, not affiliated with Anthropic; never imply otherwise.
 - **DarkRoom** — Gamma radiography toolkit (iPhone + Apple Watch). Pages at `/darkroom/`. Coming soon.
+- **FocalLaw** — Phased array (PAUT) scan plans and data review for weld inspection, Mac (Apple silicon) + iPad. Pages at `/focallaw/` (index, privacy, terms, support). Coming soon. Free download, one 14-day trial, then one-time purchases: Data Review $74.99, Scan Plan Builder $74.99, Complete $119.99, Upgrade to Complete $44.99. Support: support.focallaw@carboncode.app. Sizing is by hand only (Peak, Start, End, Top, Bottom): never claim auto sizing, auto-find or grading. Evident, OmniScan and OmniPC are named only descriptively; FocalLaw is not affiliated with Evident. User-facing units are inches.
 
 ## Services
 
@@ -198,7 +199,7 @@ The repo already follows a flat per-app subfolder pattern. Don't restructure int
 │   ├── site.js             # Tiny shared script (before/after slider)
 │   ├── screens/            # App screenshots (fp2-*, up-*)
 │   └── work/               # Client before/after screenshots
-├── formulapulse/  utcal/  usagepro/  darkroom/
+├── formulapulse/  utcal/  usagepro/  darkroom/  focallaw/
 │   ├── index.html          # App landing
 │   ├── privacy.html        # App Store privacy policy
 │   ├── terms.html          # Terms of use (+ subscription terms)
@@ -218,7 +219,7 @@ URLs follow the file structure:
 - `https://carboncode.app/formulapulse/privacy.html` — Privacy
 - `https://carboncode.app/formulapulse/terms.html` — Terms
 - `https://carboncode.app/formulapulse/support.html` — Support
-- Same pattern for `/utcal/`, `/usagepro/`, `/darkroom/`
+- Same pattern for `/utcal/`, `/usagepro/`, `/darkroom/`, `/focallaw/`
 - `https://carboncode.app/websites/` — Website rebuild services
 
 ### Hosting & deployment — don't break this

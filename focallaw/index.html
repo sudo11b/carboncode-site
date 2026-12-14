@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FocalLaw — PAUT Scan Plans and Data Review for Mac and iPad</title>
+    <meta name="description" content="Phased array scan plans and data review for weld inspection, on Mac and iPad. Build the plan, open the OmniScan data file, size indications by hand.">
+    <meta name="theme-color" content="#0A0A0A">
+    <meta property="og:title" content="FocalLaw — CarbonCode">
+    <meta property="og:description" content="Phased array scan plans and data review for weld inspection, on Mac and iPad.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://carboncode.app/focallaw/">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="stylesheet" href="/assets/style.css?v=7">
+    <style>
+        .section-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--text-muted);
+            margin: 40px 0 12px;
+        }
+        .feature-item {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 18px 20px;
+            margin: 12px 0;
+        }
+        .feature-item h3 { font-size: 15px; margin: 0 0 6px; }
+        .feature-item p { font-size: 14px; margin: 0 0 10px; line-height: 1.5; }
+        .feature-item p:last-child { margin-bottom: 0; }
+        .app-icon {
+            display: block;
+            width: 96px;
+            height: 96px;
+            margin-bottom: 16px;
+        }
+        .pricing-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin: 16px 0;
+        }
+        @media (max-width: 480px) {
+            .pricing-card { grid-template-columns: 1fr; }
+        }
+        .plan {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 20px;
+        }
+        .plan.featured {
+            border-color: var(--orange-border);
+            background: var(--orange-dim);
+        }
+        .plan-name {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-muted);
+            margin: 0 0 8px;
+        }
+        .plan.featured .plan-name { color: var(--orange-bright); }
+        .plan-price {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--text);
+            letter-spacing: -0.5px;
+            line-height: 1;
+        }
+        .plan-note {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin: 10px 0 0;
+        }
+        .plan.featured .plan-note { color: var(--orange-bright); }
+    </style>
+</head>
+<body>
+<!-- @header current=apps -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="brand" href="/" aria-label="CarbonCode home"><svg width="22" height="22" viewBox="0 0 200 200" aria-hidden="true"><polygon points="180,100 140,169.28 60,169.28 20,100 60,30.72 140,30.72" fill="none" stroke="#E83A0A" stroke-width="14" stroke-linejoin="round"/><circle cx="100" cy="100" r="20" fill="#E83A0A"/></svg><span class="brand-word">Carbon<span class="cc">Code</span></span></a>
+        <nav class="site-nav" aria-label="Main">
+            <a href="/#apps" aria-current="page">Apps</a>
+            <a href="/websites/">Websites</a>
+            <a href="/about.html">About</a>
+            <a class="nav-cta" href="/websites/#contact">Start a project</a>
+        </nav>
+    </div>
+</header>
+<!-- /@header -->
+<!-- @appbar focallaw -->
+<nav class="app-bar" aria-label="FocalLaw">
+    <a class="app-bar-name" href="/focallaw/" aria-current="page">FocalLaw</a>
+    <a href="/focallaw/privacy.html">Privacy</a>
+    <a href="/focallaw/terms.html">Terms</a>
+    <a href="/focallaw/support.html">Support</a>
+</nav>
+<!-- /@appbar -->
+
+    <main id="main" class="wrap">
+        <section class="hero">
+            <img class="app-icon" src="/assets/screens/fl-icon.png" width="384" height="384" alt="">
+            <span class="kicker">Phased array UT · Mac + iPad</span>
+            <div style="display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:12px 0 16px;">
+                <h1 style="margin:0;">FocalLaw</h1>
+                <span class="badge-soon">Coming soon</span>
+            </div>
+            <p class="lede">Phased array scan plans and data review for weld inspection. Build the plan before you go out, and review the data file when you come back.</p>
+            <p>A Mac and iPad app by CarbonCode, built by a PAUT tech.</p>
+            <div class="btn-row">
+                <a class="btn btn-primary" href="support.html">Support</a>
+                <a class="btn btn-ghost" href="mailto:support.focallaw@carboncode.app">Contact</a>
+            </div>
+        </section>
+
+        <p class="section-label">Data Review</p>
+
+        <div class="feature-item">
+            <h3>Open the data file</h3>
+            <p>Opens OmniScan .nde files and MX2 .opd files. C-scan, B-scan, S-scan and A-scan together, with the weld's bevel, root and wall drawn on the S-scan for each leg, so you can tell an indication from the weld's own geometry.</p>
+        </div>
+
+        <div class="feature-item">
+            <h3>Size it by hand</h3>
+            <p>You place Peak, Start, End, Top and Bottom, and FocalLaw measures where you put them: where it starts along the weld, length, height, depth, leg and dB. FocalLaw does not find, size or grade indications for you. Every call is yours.</p>
+        </div>
+
+        <div class="feature-item">
+            <h3>Gain, 3D and export</h3>
+            <p>Change the gain after the scan, see the sized indication in the part in 3D, and save the readings as CSV, text or an image. Everything reads in inches.</p>
+        </div>
+
+        <p class="section-label">Scan Plan Builder</p>
+
+        <div class="feature-item">
+            <h3>Plan in the scope's order</h3>
+            <p>Part &amp; Weld, Probes &amp; Wedges, Groups and Scanning, set up page by page the way the instrument asks for them. Place the probe from the weld centreline by the wedge front or the beam exit point.</p>
+        </div>
+
+        <div class="feature-item">
+            <h3>Beam check</h3>
+            <p>See which parts of the weld the beams reach (root, fill, cap and the HAZ), how far each beam is from square to the bevel, and the sound path to it. It shows what the beams reach. Your procedure decides what is enough.</p>
+        </div>
+
+        <div class="feature-item">
+            <h3>Library and report</h3>
+            <p>A library of phased array probes and wedges, plus your own probes, wedges, welds and materials, synced through iCloud. The plan report lays out the part, the probes, the groups and the drawings for printing or sharing.</p>
+        </div>
+
+        <h2>Pricing</h2>
+        <p>Free to download, with one 14-day free trial that covers both parts. After that, buy the part you use, or both. One-time purchases, no subscription, for your Apple Account on Mac and iPad, with Family Sharing.</p>
+        <div class="pricing-card">
+            <div class="plan">
+                <p class="plan-name">Data Review</p>
+                <div class="plan-price">$74.99</div>
+                <p class="plan-note">Open, review and size data files.</p>
+            </div>
+            <div class="plan">
+                <p class="plan-name">Scan Plan Builder</p>
+                <div class="plan-price">$74.99</div>
+                <p class="plan-note">Plans, the Library, Beam check and the plan report.</p>
+            </div>
+            <div class="plan featured">
+                <p class="plan-name">Complete</p>
+                <div class="plan-price">$119.99</div>
+                <p class="plan-note">Both parts.</p>
+            </div>
+            <div class="plan">
+                <p class="plan-name">Upgrade to Complete</p>
+                <div class="plan-price">$44.99</div>
+                <p class="plan-note">For owners of one part.</p>
+            </div>
+        </div>
+        <p class="fine">Prices in US dollars. The App Store shows the price in your country.</p>
+
+        <h2>Requirements</h2>
+        <p>A Mac with Apple silicon running macOS 15 or later, or an iPad running iPadOS 18 or later.</p>
+
+        <h2>Your data</h2>
+        <p>There is no account, no analytics and no CarbonCode server. Data files stay where they are and are only read. Your plans, sizing and Library sync between your own devices through iCloud. The details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+        <div class="card">
+            <h3>A planning and review aid, not a procedure</h3>
+            <p>FocalLaw does not replace a qualified technician, your written procedure or the governing code. Check every plan on a reference block before you rely on it.</p>
+        </div>
+
+        <h2>Legal &amp; Support</h2>
+        <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+            <li><a href="support.html">Support &amp; FAQ</a></li>
+        </ul>
+
+        <h2>Contact</h2>
+        <p>Support: <a href="mailto:support.focallaw@carboncode.app">support.focallaw@carboncode.app</a></p>
+        <p class="fine">Evident, OmniScan and OmniPC are trademarks of Evident Corporation, used here only to name the instruments and files FocalLaw works with. FocalLaw is an independent app, not affiliated with or endorsed by Evident.</p>
+    </main>
+
+<!-- @footer -->
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <div>
+            <a class="brand" href="/"><svg width="22" height="22" viewBox="0 0 200 200" aria-hidden="true"><polygon points="180,100 140,169.28 60,169.28 20,100 60,30.72 140,30.72" fill="none" stroke="#E83A0A" stroke-width="14" stroke-linejoin="round"/><circle cx="100" cy="100" r="20" fill="#E83A0A"/></svg><span class="brand-word">Carbon<span class="cc">Code</span></span></a>
+            <div class="footer-identity">Indie Studio · Veteran Run</div>
+            <p class="footer-tag">Mobile apps that earn a spot on your home screen.</p>
+        </div>
+        <div>
+            <h2>Apps</h2>
+            <ul>
+                <li><a href="/formulapulse/">FormulaPulse</a></li>
+                <li><a href="/usagepro/">UsagePro for Claude</a></li>
+                <li><a href="/utcal/">UTCal</a></li>
+                <li><a href="/darkroom/">DarkRoom</a></li>
+                <li><a href="/focallaw/">FocalLaw</a></li>
+            </ul>
+        </div>
+        <div>
+            <h2>Studio</h2>
+            <ul>
+                <li><a href="/websites/">Website rebuilds</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="https://www.facebook.com/profile.php?id=61564563694055">Facebook</a></li>
+                <li><a href="mailto:tomas@carboncode.app">tomas@carboncode.app</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-copy">© 2026 CarbonCode. Texas, USA.</div>
+</footer>
+<!-- /@footer -->
+</body>
+</html>

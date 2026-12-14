@@ -29,6 +29,7 @@ APPS = {
     "formulapulse": "FormulaPulse",
     "usagepro": "UsagePro for Claude",
     "darkroom": "DarkRoom",
+    "focallaw": "FocalLaw",
 }
 
 
@@ -79,6 +80,7 @@ FOOTER = "\n".join([
     '                <li><a href="/usagepro/">UsagePro for Claude</a></li>',
     '                <li><a href="/utcal/">UTCal</a></li>',
     '                <li><a href="/darkroom/">DarkRoom</a></li>',
+    '                <li><a href="/focallaw/">FocalLaw</a></li>',
     '            </ul>',
     '        </div>',
     '        <div>',

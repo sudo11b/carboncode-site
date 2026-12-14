@@ -13,7 +13,7 @@ Hosted on **Cloudflare Pages**, domain managed through **Namecheap → Cloudflar
 ├── 404.html                # Branded 404 (root-absolute paths only)
 ├── websites/index.html     # Website rebuild services + L3SA case study
 ├── assets/                 # style.css, site.js, fonts, screens/, work/
-├── formulapulse/ utcal/ usagepro/ darkroom/
+├── formulapulse/ utcal/ usagepro/ darkroom/ focallaw/
 │   └── index, privacy, terms, support (.html)
 ├── rt-quiz/                # Unlisted
 ├── functions/api/quote.js  # Pages Function behind the quote form on /websites/
