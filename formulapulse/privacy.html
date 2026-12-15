@@ -34,7 +34,7 @@
 
     <main id="main" class="wrap">
         <h1>Privacy Policy</h1>
-        <p class="muted">FormulaPulse · Last updated October 18, 2026 · Effective October 18, 2026</p>
+        <p class="muted">FormulaPulse · Last updated December 15, 2026 · Effective December 15, 2026</p>
 
         <p>This Privacy Policy describes how CarbonCode ("we," "us," "our"), operated by Tomas Ramirez as a sole proprietor, collects, uses, and shares information when you use the FormulaPulse mobile application (the "App") on iOS, iPadOS, and watchOS.</p>
 
@@ -48,7 +48,7 @@
             <li>Free-tier users see native advertisements served by Google AdMob, which may collect device identifiers for ad delivery.</li>
             <li>We display a consent prompt for users in the EEA, UK, and Switzerland (via Google's User Messaging Platform) and show Apple's App Tracking Transparency prompt as required.</li>
             <li>Pit Wall, the AI race assistant in FormulaPulse Pro, sends your question to Anthropic's Claude to write each answer. It is off until you turn it on, and you can turn it off again in Settings. Anthropic does not use it to train models and deletes it within 30 days.</li>
-            <li>Story summaries are written on your device and are not sent to any third party. The short overview at the top of a daily digest is written by Claude from the public news headlines in that digest. Nothing about you or your device is sent for it.</li>
+            <li>Story summaries are written by Apple Intelligence on your iPhone. A long article may be summarized with Apple's Private Cloud Compute instead, which Apple does not store or use for anything else, and the summary says so. Neither sends anything to a third-party AI provider. The short overview at the top of a daily digest is written by Claude from the public news headlines in that digest. Nothing about you or your device is sent for it.</li>
             <li>We do not knowingly collect data from children under 13.</li>
         </ul>
 
@@ -84,6 +84,9 @@
             <li>The Formula 1 timing data the question needs (lap times, gaps, tyre stints, results), which our server fetches from public sources.</li>
         </ul>
         <p>The conversation itself is kept on your device. Our server does not store your questions or Claude's answers. It keeps only a per-device count of questions asked, so that daily and monthly usage limits can be applied, and a short one-way hash of your device token for that purpose. Your APNs device token is the only identifier sent, and it is used to authenticate with our server. Anthropic processes the request under its commercial terms: it does not use the content to train models and deletes it within 30 days.</p>
+
+        <h3>Story summaries</h3>
+        <p>When you ask for a summary of a story, Apple's on-device model writes it from the article's text. If the article is too long for the on-device model, and Apple's Private Cloud Compute is available to you, the article's text is sent from your iPhone to Private Cloud Compute instead, and the summary is marked "Summarized with Private Cloud Compute". Only the text of the public article and our summarizing instructions are sent; nothing about you or your device is included, and the request does not pass through our servers. Apple does not keep the request after answering it. If Private Cloud Compute is unavailable, your iPhone summarizes a shortened version of the article.</p>
 
         <h3>Information sent for digest overviews</h3>
         <p>Each daily digest notification opens with a short overview. Our server asks Anthropic's Claude to write it from the digest's news stories: the headline, the name of the outlet and a short description taken from that outlet's public RSS feed. Nothing about you or your device is included, and the same overview is used for everyone whose digest has the same stories. This applies to free and Pro users and has no opt-in, because the text sent is public news. Anthropic processes the request under its commercial terms: it does not use the content to train models and deletes it within 30 days. Our server does not store the text it sends or receives; it keeps only a daily count of overviews written and what they cost. If an overview cannot be written, your device writes one with Apple's on-device model, or the digest shows the list of headlines.</p>
