@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy — UsagePro for Grok</title>
+    <meta name="description" content="Privacy Policy for UsagePro for Grok, the Mac menu bar and Dock app that shows your Grok usage. No analytics, no CarbonCode servers, secrets stored in the Keychain.">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="stylesheet" href="/assets/style.css?v=7">
+</head>
+<body>
+<!-- @header current=apps -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="brand" href="/" aria-label="CarbonCode home"><svg width="22" height="22" viewBox="0 0 200 200" aria-hidden="true"><polygon points="180,100 140,169.28 60,169.28 20,100 60,30.72 140,30.72" fill="none" stroke="#E83A0A" stroke-width="14" stroke-linejoin="round"/><circle cx="100" cy="100" r="20" fill="#E83A0A"/></svg><span class="brand-word">Carbon<span class="cc">Code</span></span></a>
+        <nav class="site-nav" aria-label="Main">
+            <a href="/#apps" aria-current="page">Apps</a>
+            <a href="/websites/">Websites</a>
+            <a href="/about.html">About</a>
+            <a class="nav-cta" href="/websites/#contact">Start a project</a>
+        </nav>
+    </div>
+</header>
+<!-- /@header -->
+<!-- @appbar grokusagepro -->
+<nav class="app-bar" aria-label="UsagePro for Grok">
+    <a class="app-bar-name" href="/grokusagepro/">UsagePro for Grok</a>
+    <a href="/grokusagepro/privacy.html" aria-current="page">Privacy</a>
+    <a href="/grokusagepro/terms.html">Terms</a>
+    <a href="/grokusagepro/support.html">Support</a>
+</nav>
+<!-- /@appbar -->
+
+    <main id="main" class="wrap">
+        <h1>Privacy Policy</h1>
+        <p class="muted">UsagePro for Grok · Last updated December 20, 2026 · Effective December 20, 2026</p>
+
+        <p>This Privacy Policy describes how CarbonCode ("we," "us," "our"), operated by Tomas Ramirez as a sole proprietor, handles information when you use the UsagePro for Grok application (the "App") on macOS. The App runs on your Mac and talks directly to grok.com and, if you choose, to the Grok Console management API. CarbonCode runs no servers for the App and sits nowhere in between, so we collect essentially no data.</p>
+
+        <h2>1. Summary</h2>
+        <div class="card">
+            <ul style="margin:0;">
+                <li>UsagePro for Grok does not require an account with CarbonCode.</li>
+                <li>Your grok.com session is saved only in the macOS Keychain and is sent only to grok.com.</li>
+                <li>An optional Grok Console management key and team ID are saved only in the macOS Keychain and are sent only to the Grok Console management API.</li>
+                <li>Usage history and Activity counts are stored on your Mac and are never sent to us.</li>
+                <li>The Activity tab reads your local Grok Build folder read-only and keeps counts only, never message text.</li>
+                <li>We do not use third-party analytics, advertising SDKs, or crash-reporting services.</li>
+                <li>Full Unlock is handled entirely by Apple. We never see your payment information.</li>
+                <li>The App is independent and is not affiliated with or endorsed by SpaceXAI.</li>
+            </ul>
+        </div>
+
+        <h2>2. Information we collect</h2>
+        <p>We do not collect, transmit, or store any personal information on our servers. This matches the "Data Not Collected" privacy label on the App's Mac App Store page.</p>
+
+        <h2>3. How the App uses your Grok accounts</h2>
+        <h3>3.1 grok.com sign-in</h3>
+        <p>You sign in on grok.com's own pages, shown in a web view inside the App. The App does not read or store what you type there. Once you are signed in, it keeps the grok.com cookies that grok.com issued and saves them in the macOS Keychain. It sends them only to grok.com and never writes them to preferences or logs. Like a browser, the sign-in web view keeps its own cookies and site data in the App's sandbox container (section 4).</p>
+        <h3>3.2 What the App requests from grok.com</h3>
+        <p>Using that session, the App requests the same usage summary that grok.com's Settings → Usage page loads: your weekly usage percentage, each product's share of the week, the reset time, and any extra usage credit balance. It requests this at the refresh interval you choose in Settings (every 1, 5, or 10 minutes; one minute at the fastest). The App does not access your conversations, prompts, or Grok's responses.</p>
+        <p>This is a private, undocumented interface that grok.com's own web app uses, and its owner can change it without notice.</p>
+        <h3>3.3 Grok Console spend (optional)</h3>
+        <p>If you paste a Grok Console management key and team ID in Settings, the App saves both in the macOS Keychain and uses them to request your team's API usage, spend, and prepaid balance from the Grok Console management API on the same refresh interval. If you never paste a key, the App never contacts that API. Settings → Clear Console Key deletes both from the Keychain.</p>
+
+        <h2>4. What is stored on your Mac</h2>
+        <ul>
+            <li><strong>grok.com session</strong>: saved in the macOS Keychain, as described above.</li>
+            <li><strong>Console management key and team ID</strong>: saved in the macOS Keychain, only if you add them.</li>
+            <li><strong>Sign-in web view data</strong>: the sign-in page runs in a standard WebKit web view, which keeps its own cookies and site data in the App's sandbox container. None of it is sent to us.</li>
+            <li><strong>Trial start date</strong>: a single date in the macOS Keychain, so deleting and reinstalling the App does not restart the free trial. It is never sent anywhere.</li>
+            <li><strong>Purchase marker</strong>: if you buy Full Unlock, a small flag in the macOS Keychain recording that the App Store last confirmed the purchase, so the App does not briefly show the lock screen while the App Store answers at launch. It is never sent anywhere.</li>
+            <li><strong>Usage history</strong>: a local SQLite database in the App's sandbox container. Each refresh records the weekly percentage, product shares, reset time, extra credit balance and, if a Console key is saved, Console spend, so the App can chart them and project whether you will run out before the reset.</li>
+            <li><strong>Activity counts</strong>: a small cache in the App's sandbox container holding counts (sessions, messages, days, hours, models) and the size and modification time of the Grok Build files they came from, so unchanged files are not re-read. It never holds message text or file contents.</li>
+            <li><strong>Preferences</strong>: settings such as the refresh interval, alert threshold, dashboard layout and visible cards, plus, if you pick the Grok folder by hand, a read-only bookmark to that folder.</li>
+        </ul>
+
+        <h2>5. The Activity tab and your Grok Build folder</h2>
+        <p>The Activity tab counts your own local Grok Build work. It reads files in the hidden <code>~/.grok</code> folder on your Mac, read-only, and never writes there. While reading, it looks only at what it needs for counting: whether a message is a real prompt, its timestamp, and the model name. It discards the rest immediately and never stores or shows message text, file contents, session titles, or paths outside that folder. Nothing it reads leaves your Mac.</p>
+
+        <h2>6. Notifications</h2>
+        <p>Alerts are off until you turn them on. When enabled, macOS asks for your permission. The App then notifies you when your weekly usage crosses the threshold you set, and once per weekly window when your current pace projects that you will run out before the reset. These are local notifications created on your Mac, not delivered through any server.</p>
+
+        <h2>7. Sample data</h2>
+        <p>"Explore with sample data" runs the App on built-in sample numbers. In that mode the App makes no network requests, does not read the Keychain, does not touch your real history, and does not read your Grok Build folder. Nothing from it is saved.</p>
+
+        <h2>8. Free trial and Full Unlock</h2>
+        <p>The App includes a free 7-day trial. After the trial it locks until you buy Full Unlock, a one-time in-app purchase processed by Apple through the Mac App Store. CarbonCode does not receive, process, or store your payment card number or any other payment information. For purchase history and billing, contact Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+        <h2>9. Apple platform services</h2>
+        <p>Apple may collect certain usage and diagnostic data from any Mac App Store app, as described in Apple's Privacy Policy. That is governed by Apple, not CarbonCode. You can manage it in <strong>System Settings → Privacy &amp; Security → Analytics &amp; Improvements</strong>.</p>
+
+        <h2>10. Third-party services</h2>
+        <p>The App uses no third-party analytics, advertising, social media, or crash-reporting SDKs, and no third-party code libraries. The only servers it contacts are grok.com, the Grok Console management API (only if you add a key), and Apple's, for purchases. The sign-in pages belong to grok.com, and anything they load or ask you to do, including any sign-in provider you choose, is governed by grok.com's operator and that provider, not by this policy.</p>
+
+        <h2>11. Data retention and deletion</h2>
+        <ul>
+            <li><strong>Sign out.</strong> Settings → Account → Sign Out of grok.com deletes the saved session from the Keychain and clears grok.com's data from the App's web view. Clear Console Key removes the Console key and team ID. Do both before deleting the App, because macOS does not remove Keychain items when an app is deleted.</li>
+            <li><strong>History, Activity counts, and web view data.</strong> These stay on your Mac until you remove them. To erase them, quit and delete the App, then delete its sandbox container folder, <code style="overflow-wrap:anywhere">~/Library/Containers/com.carboncode.grokusagepro</code>.</li>
+            <li><strong>Trial start date and purchase marker.</strong> Both stay in the Keychain after the App is deleted. The trial date is kept by design so a reinstall does not restart the trial.</li>
+            <li><strong>Our side.</strong> Because we do not collect data, we have nothing to retain or delete.</li>
+        </ul>
+
+        <h2>12. Data security</h2>
+        <p>Secrets are protected by the macOS Keychain. The App runs in the macOS App Sandbox with outgoing network connections, read-only access to the Grok Build folder, and read-only access to a folder you pick. It connects over HTTPS. Your history stays on your Mac and is covered by macOS protections such as FileVault.</p>
+
+        <h2>13. Children</h2>
+        <p>The App is a utility for people who use Grok and is not directed at children. We do not knowingly collect personal information from anyone under 13.</p>
+
+        <h2>14. Your rights</h2>
+        <p>Since we do not collect or store personal data, there is nothing for us to access, correct, or delete on your behalf. For data Apple holds, see <a href="https://privacy.apple.com">privacy.apple.com</a>. For data about your Grok account, contact the operator of grok.com.</p>
+
+        <h2>15. Changes to this policy</h2>
+        <p>We may update this Privacy Policy from time to time. The "Last updated" date at the top shows the latest revision.</p>
+
+        <h2>16. Contact</h2>
+        <p>CarbonCode — Tomas Ramirez (sole proprietor)<br>
+        Email: <a href="mailto:support.usagepro@carboncode.app">support.usagepro@carboncode.app</a></p>
+    </main>
+
+<!-- @footer -->
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <div>
+            <a class="brand" href="/"><svg width="22" height="22" viewBox="0 0 200 200" aria-hidden="true"><polygon points="180,100 140,169.28 60,169.28 20,100 60,30.72 140,30.72" fill="none" stroke="#E83A0A" stroke-width="14" stroke-linejoin="round"/><circle cx="100" cy="100" r="20" fill="#E83A0A"/></svg><span class="brand-word">Carbon<span class="cc">Code</span></span></a>
+            <div class="footer-identity">Indie Studio · Veteran Run</div>
+            <p class="footer-tag">Mobile apps that earn a spot on your home screen.</p>
+        </div>
+        <div>
+            <h2>Apps</h2>
+            <ul>
+                <li><a href="/formulapulse/">FormulaPulse</a></li>
+                <li><a href="/usagepro/">UsagePro for Claude</a></li>
+                <li><a href="/utcal/">UTCal</a></li>
+                <li><a href="/darkroom/">DarkRoom</a></li>
+                <li><a href="/focallaw/">FocalLaw</a></li>
+            </ul>
+        </div>
+        <div>
+            <h2>Studio</h2>
+            <ul>
+                <li><a href="/websites/">Website rebuilds</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="https://www.facebook.com/profile.php?id=61564563694055">Facebook</a></li>
+                <li><a href="mailto:tomas@carboncode.app">tomas@carboncode.app</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-copy">© 2026 CarbonCode. Texas, USA.</div>
+</footer>
+<!-- /@footer -->
+</body>
+</html>

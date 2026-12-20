@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Support — UsagePro for Grok</title>
+    <meta name="description" content="Support and FAQ for UsagePro for Grok: grok.com sign-in, Grok Console spend, History, the Activity tab, restoring your purchase, and the free trial.">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="stylesheet" href="/assets/style.css?v=7">
+</head>
+<body>
+<!-- @header current=apps -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="brand" href="/" aria-label="CarbonCode home"><svg width="22" height="22" viewBox="0 0 200 200" aria-hidden="true"><polygon points="180,100 140,169.28 60,169.28 20,100 60,30.72 140,30.72" fill="none" stroke="#E83A0A" stroke-width="14" stroke-linejoin="round"/><circle cx="100" cy="100" r="20" fill="#E83A0A"/></svg><span class="brand-word">Carbon<span class="cc">Code</span></span></a>
+        <nav class="site-nav" aria-label="Main">
+            <a href="/#apps" aria-current="page">Apps</a>
+            <a href="/websites/">Websites</a>
+            <a href="/about.html">About</a>
+            <a class="nav-cta" href="/websites/#contact">Start a project</a>
+        </nav>
+    </div>
+</header>
+<!-- /@header -->
+<!-- @appbar grokusagepro -->
+<nav class="app-bar" aria-label="UsagePro for Grok">
+    <a class="app-bar-name" href="/grokusagepro/">UsagePro for Grok</a>
+    <a href="/grokusagepro/privacy.html">Privacy</a>
+    <a href="/grokusagepro/terms.html">Terms</a>
+    <a href="/grokusagepro/support.html" aria-current="page">Support</a>
+</nav>
+<!-- /@appbar -->
+
+    <main id="main" class="wrap">
+        <h1>Support</h1>
+        <p class="muted">UsagePro for Grok</p>
+
+        <div class="card">
+            <h3>Get in touch</h3>
+            <p>Email is the fastest way to reach us. Please include your Mac model, your macOS version, the App version (shown in the About window), and what you were doing when the problem happened.</p>
+            <p>Never send your password, your grok.com session, or your Console management key. We don't need any of them.</p>
+            <p><strong>Email:</strong> <a href="mailto:support.usagepro@carboncode.app">support.usagepro@carboncode.app</a></p>
+        </div>
+
+        <h2>Common questions</h2>
+
+        <h3>Is UsagePro for Grok affiliated with SpaceXAI?</h3>
+        <p>No. UsagePro for Grok is an independent app from CarbonCode. It is not affiliated with or endorsed by SpaceXAI. Grok is a trademark of its owner.</p>
+
+        <h3>What is "Explore with sample data"?</h3>
+        <p>It runs the whole App on built-in sample numbers so you can look around before signing in. A banner reads "Sample data, not your usage". Nothing is sent anywhere and nothing is saved. Sign out (or exit the demo) to return to the sign-in screen. Your real history is never touched.</p>
+
+        <h2>Sign-in and accounts</h2>
+
+        <h3>The sign-in window keeps coming back</h3>
+        <p>If grok.com rejects the saved session (it expired, or you signed out of grok.com elsewhere), the App clears it and asks you to sign in again. Usually signing in once more is all it takes. If it loops:</p>
+        <ol style="padding-left:22px;">
+            <li>Open Settings → Account → Sign Out of grok.com, quit the App with ⌘Q, reopen it, and sign in again.</li>
+            <li>Check that grok.com Settings → Usage works in your browser with the same account.</li>
+        </ol>
+
+        <h3>How do I add Grok Console API spend?</h3>
+        <p>Open Settings → Console, paste a management API key and your team ID from the Grok Console, and save. The Console section then appears on the dashboard. Without a key the App simply leaves that section out. If the key is rejected, the App clears only the Console key; weekly usage keeps updating.</p>
+
+        <h2>Dashboard and History</h2>
+
+        <h3>History says "Collecting data"</h3>
+        <p>That is expected on day one. grok.com reports where you are now, not your past usage, so the App builds History by saving a snapshot on your Mac at each refresh. It records only while the App is running; turning on Launch at login keeps the record more continuous.</p>
+
+        <h3>Why does it say "Not enough data to project"?</h3>
+        <p>The pace projection waits until at least 10% of the weekly window has passed and the App has at least five readings. Before that, any projection would be guesswork.</p>
+
+        <h3>What does the run-out warning mean?</h3>
+        <p>If your current pace would take the weekly pool past 100% before it resets, the dashboard shows a warning with the projected time, the menu bar shows a warning mark, and, if alerts are on, you get one notification for that week. It clears after the reset.</p>
+
+        <h2>Activity tab</h2>
+
+        <h3>Activity says "Grok Build not found"</h3>
+        <p>The Activity tab counts local Grok Build sessions from the hidden <code>~/.grok</code> folder. If Grok Build has never run on this Mac, there is nothing to count. If it has and the tab still can't see it, use the folder picker in Settings to choose your Grok folder. Access is read-only.</p>
+
+        <h3>Does Activity read my messages?</h3>
+        <p>It counts them; it doesn't keep them. The App reads only what it needs to count (timestamps, whether a prompt is real, and model names) and discards the rest. It never stores or shows message text, and it never writes into the Grok folder. Token totals show "—" because Grok Build does not record them locally.</p>
+
+        <h2>Trial and purchase</h2>
+
+        <h3>How does the free trial work?</h3>
+        <p>The first launch explains the trial and the price, then you choose Start free trial or unlock right away. The trial lasts 7 days with everything unlocked and needs no payment details.</p>
+
+        <h3>What happens when the trial ends?</h3>
+        <p>The App locks: dashboard, menu bar figures, history, Activity, and alerts stop until you buy Full Unlock. Nothing is deleted, and everything resumes when you unlock. Reinstalling does not restart the trial.</p>
+
+        <h3>What does Full Unlock cost?</h3>
+        <p>It is a one-time purchase through the Mac App Store, not a subscription. The price shown in the App when you buy is the one that applies in your storefront.</p>
+
+        <h3>How do I restore my purchase?</h3>
+        <p>Use Restore Purchases on the unlock screen or in Settings, signed in to the App Store with the Apple ID you bought it with.</p>
+
+        <h3>Can I get a refund?</h3>
+        <p>Apple handles refunds for Mac App Store purchases. Request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+        <h2>Your data</h2>
+
+        <h3>Does the App send my usage to you?</h3>
+        <p>No. There is no CarbonCode account, no analytics, and no CarbonCode server. See the <a href="privacy.html">Privacy Policy</a>.</p>
+
+        <h3>How do I remove my data?</h3>
+        <p>Sign out of grok.com and clear the Console key in Settings first; that removes the secrets from your Keychain. Then quit and delete the App, and delete <code style="overflow-wrap:anywhere">~/Library/Containers/com.carboncode.grokusagepro</code> to remove local history and Activity counts.</p>
+
+        <h2>When something breaks</h2>
+        <p>The App reads weekly usage from the same private interface grok.com's Usage page uses. It isn't documented and can change without notice. If the App shows errors or stops updating, email us with your App version.</p>
+
+        <h2>Legal</h2>
+        <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+    </main>
+
+<!-- @footer -->
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <div>
+            <a class="brand" href="/"><svg width="22" height="22" viewBox="0 0 200 200" aria-hidden="true"><polygon points="180,100 140,169.28 60,169.28 20,100 60,30.72 140,30.72" fill="none" stroke="#E83A0A" stroke-width="14" stroke-linejoin="round"/><circle cx="100" cy="100" r="20" fill="#E83A0A"/></svg><span class="brand-word">Carbon<span class="cc">Code</span></span></a>
+            <div class="footer-identity">Indie Studio · Veteran Run</div>
+            <p class="footer-tag">Mobile apps that earn a spot on your home screen.</p>
+        </div>
+        <div>
+            <h2>Apps</h2>
+            <ul>
+                <li><a href="/formulapulse/">FormulaPulse</a></li>
+                <li><a href="/usagepro/">UsagePro for Claude</a></li>
+                <li><a href="/utcal/">UTCal</a></li>
+                <li><a href="/darkroom/">DarkRoom</a></li>
+                <li><a href="/focallaw/">FocalLaw</a></li>
+            </ul>
+        </div>
+        <div>
+            <h2>Studio</h2>
+            <ul>
+                <li><a href="/websites/">Website rebuilds</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="https://www.facebook.com/profile.php?id=61564563694055">Facebook</a></li>
+                <li><a href="mailto:tomas@carboncode.app">tomas@carboncode.app</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-copy">© 2026 CarbonCode. Texas, USA.</div>
+</footer>
+<!-- /@footer -->
+</body>
+</html>

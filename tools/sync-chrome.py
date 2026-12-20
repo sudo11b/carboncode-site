@@ -28,6 +28,7 @@ APPS = {
     "utcal": "UTCal",
     "formulapulse": "FormulaPulse",
     "usagepro": "UsagePro for Claude",
+    "grokusagepro": "UsagePro for Grok",
     "darkroom": "DarkRoom",
     "focallaw": "FocalLaw",
 }
