@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Privacy Policy — UsagePro for Claude</title>
-    <meta name="description" content="Privacy Policy for UsagePro for Claude, the macOS menu bar and Dock app that shows your Claude usage. No analytics, no CarbonCode servers, session stored in the Keychain.">
+    <title>Privacy Policy — UsagePro</title>
+    <meta name="description" content="Privacy Policy for UsagePro on Mac and iPhone. No sign-in, no analytics, no CarbonCode servers. Your limits stay on your Mac and in your own private iCloud.">
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="stylesheet" href="/assets/style.css?v=7">
 </head>
@@ -24,8 +24,8 @@
 </header>
 <!-- /@header -->
 <!-- @appbar usagepro -->
-<nav class="app-bar" aria-label="UsagePro for Claude">
-    <a class="app-bar-name" href="/usagepro/">UsagePro for Claude</a>
+<nav class="app-bar" aria-label="UsagePro">
+    <a class="app-bar-name" href="/usagepro/">UsagePro</a>
     <a href="/usagepro/privacy.html" aria-current="page">Privacy</a>
     <a href="/usagepro/terms.html">Terms</a>
     <a href="/usagepro/support.html">Support</a>
@@ -34,80 +34,93 @@
 
     <main id="main" class="wrap">
         <h1>Privacy Policy</h1>
-        <p class="muted">UsagePro for Claude · Last updated September 29, 2026 · Effective September 29, 2026</p>
+        <p class="muted">UsagePro · Last updated December 25, 2026 · Effective December 25, 2026</p>
 
-        <p>This Privacy Policy describes how CarbonCode ("we," "us," "our"), operated by Tomas Ramirez as a sole proprietor, handles information when you use the UsagePro for Claude application (the "App") on macOS. UsagePro runs on your Mac and talks directly to claude.ai. CarbonCode runs no servers for the App and sits nowhere in between, which means there is very little to tell you about data collection — because we collect essentially none.</p>
+        <p>This Privacy Policy describes how CarbonCode ("we," "us," "our"), operated by Tomas Ramirez as a sole proprietor, handles information when you use the UsagePro application (the "App") on Mac and iPhone. CarbonCode runs no servers for the App, and nothing the App reads or stores is sent to us.</p>
+        <p>It covers UsagePro 1.1.1 for Mac and 1.0.1 for iPhone, and later versions. Earlier versions worked differently: see section 10.</p>
 
         <h2>1. Summary</h2>
         <div class="card">
             <ul style="margin:0;">
-                <li>UsagePro does not require an account with CarbonCode.</li>
-                <li>The App saves your claude.ai session only in the macOS Keychain and sends it only to claude.ai. The sign-in web view keeps its own cookies and site data in the App's sandbox (section 4).</li>
-                <li>Your usage history is stored in a local database on your Mac and is never transmitted to us.</li>
-                <li>We do not use third-party analytics, advertising SDKs, or crash-reporting services.</li>
-                <li>Full Unlock is handled entirely by Apple — we never see your payment information.</li>
-                <li>UsagePro is independent and is not affiliated with or endorsed by Anthropic.</li>
+                <li>There is no sign-in. The App never asks for a password and does not connect to any AI provider.</li>
+                <li>On the Mac, it reads your limits from a small file on your own disk, and reads your coding tool's local logs to count activity.</li>
+                <li>The iPhone app gets two percentages, two reset times and two timestamps from your Mac, through your own private iCloud. You can turn this off.</li>
+                <li>Your usage history stays on your devices. We never receive it.</li>
+                <li>No third-party analytics, advertising SDKs, or crash-reporting services.</li>
+                <li>Full Unlock is handled entirely by Apple. We never see your payment information.</li>
                 <li>We do not knowingly collect data from children under 13.</li>
             </ul>
         </div>
 
         <h2>2. Information we collect</h2>
-        <p>We do not collect, transmit, or store any personal information on our servers. The App operates on your Mac and connects to claude.ai on your behalf. This matches the "Data Not Collected" privacy label on the App's Mac App Store page.</p>
+        <p>None. We do not collect, receive, or store any personal information. This matches the "Data Not Collected" privacy label on the App's App Store page.</p>
 
-        <h2>3. How the App uses your Claude account</h2>
-        <p>UsagePro shows your own Claude usage. To do that it needs to act as you on claude.ai.</p>
-        <h3>3.1 Signing in</h3>
-        <p>You sign in on claude.ai's own login page, displayed in a web view inside the App. The App does not read or store what you type on that page. It keeps only the session cookie that claude.ai issues once you are signed in. The App saves that cookie in the macOS Keychain and sends it only to claude.ai. The App does not write it to preferences or logs. The sign-in web view is standard WebKit, so, like a browser, it keeps its own cookies and site data, including claude.ai's, in the App's sandbox container (section 4). Sign Out removes the Keychain item and claude.ai's cookies (section 9).</p>
-        <h3>3.2 What the App requests from claude.ai</h3>
-        <p>Using that cookie, the App requests from claude.ai the list of organizations on your account (to find the one with your Claude subscription), your usage limits and reset times, extra-usage spend, the weekly breakdown by product, and your prepaid credit balance. It requests these at the refresh interval you choose in Settings: every 1, 5, or 10 minutes, so one minute is the fastest. Each scheduled refresh requests your usage and then your credit balance. The App also refreshes right away when you sign in, choose an organization, change the refresh interval, or unlock the App. The App does not access your conversations, your prompts, or Claude's responses.</p>
-        <p>The App relies on interfaces that claude.ai's own web app uses. They are private and undocumented, and Anthropic can change them without notice.</p>
+        <h2>3. What the App reads on your Mac</h2>
+        <h3>3.1 Your limits</h3>
+        <p>UsagePro shows the session and weekly limits that Claude Code, a separate command-line tool by Anthropic, reports on your Mac. To set this up, you paste a command into Terminal. It runs a script from inside the App that adds a status line command to <code style="overflow-wrap:anywhere">~/.claude/settings.json</code>, after saving a backup of that file. From then on, the tool passes status information to that command after its replies. The command saves only the two percentages and two reset times to <code style="overflow-wrap:anywhere">~/.claude/usagepro/limits.json</code>, and sends nothing anywhere. If you already had a status line, it keeps working.</p>
+        <p>The App reads that file. The App itself never writes to the <code>~/.claude</code> folder.</p>
+        <h3>3.2 Your activity</h3>
+        <p>The Activity tab counts sessions, messages, tokens, active days and streaks, and finds your most used model, from the session logs the tool keeps in <code style="overflow-wrap:anywhere">~/.claude/projects</code>. The App reads those logs on your Mac, read-only. The logs contain your conversations. The App processes them only to work out the counts. It does not show, store, or send any message text.</p>
 
-        <h2>4. What is stored on your Mac</h2>
+        <h2>4. What is sent through your iCloud</h2>
+        <p>If you are signed in to iCloud on your Mac, the App writes one record to your own private iCloud database so that UsagePro on your iPhone can show the same numbers. The record holds six values: your session percentage, your weekly percentage, the reset time of each, and two timestamps that say when they were read. Nothing else is in it. This data is in your private iCloud, and CarbonCode cannot read it. Apple stores it under its own terms and privacy policy.</p>
+        <p>This is on by default. To stop it, turn off Settings → iPhone → "Update my iPhone through iCloud" on the Mac. The iPhone app has a matching switch, "Update from my Mac". Nothing is written while the App is locked or showing sample data.</p>
+
+        <h2>5. What is stored on your devices</h2>
         <ul>
-            <li><strong>Session cookie</strong> — the App saves it in the macOS Keychain, as described above.</li>
-            <li><strong>Sign-in web view data</strong> — the sign-in page runs in a standard WebKit web view, which, like a browser, keeps its own cookies and site data in the App's sandbox container. That includes claude.ai's session cookie and cookies from the sign-in page's components, such as its bot check and any single sign-on provider. The App reads these cookies only to pick out the session cookie, and none of this data is sent to us.</li>
-            <li><strong>Trial start date</strong> — a single date, in the macOS Keychain, so that deleting and reinstalling the App does not restart the free trial. It is never sent anywhere.</li>
-            <li><strong>Purchase marker</strong> — if you buy Full Unlock, a small flag in the macOS Keychain recording that the App Store last confirmed the purchase. The App uses it only so that it does not briefly show the lock screen while the App Store is still answering at launch. It is replaced by the App Store's answer as soon as that arrives and is never sent anywhere.</li>
-            <li><strong>Usage history</strong> — a local SQLite database in the App's sandbox container. Each time the App refreshes, it records a snapshot of each limit's percentage and reset time and each product's share of the week, so it can chart them over time. Your credit balance and extra-usage spend are shown from the latest refresh and are not saved in that database. Nothing in it is sent to us or to anyone else.</li>
-            <li><strong>Preferences</strong> — settings such as the refresh interval, notification threshold, dashboard layout, and which organization you selected, stored in the App's local preferences.</li>
+            <li><strong>Usage history</strong>: a local database in the App's sandbox container, with each reading's percentages and reset times. If you used an earlier version, older entries can also include the other limits that version showed.</li>
+            <li><strong>Activity counts</strong> (Mac): a cache with the counts for each log file and that file's location on your Mac, so that a refresh does not have to read everything again. It holds no message text.</li>
+            <li><strong>Widget data</strong> (iPhone): the latest percentages and reset times, shared between the App and its widgets on the same iPhone.</li>
+            <li><strong>Trial start date</strong>: a single date in the Keychain, so that deleting and reinstalling the App does not restart the free trial.</li>
+            <li><strong>Purchase marker</strong>: a small flag in the Keychain recording that the App Store last confirmed your purchase, so that the App does not briefly show the lock screen at launch. The App Store's answer replaces it.</li>
+            <li><strong>Preferences</strong>: settings such as the alert threshold and dashboard layout.</li>
         </ul>
+        <p>None of this is sent to us or to anyone else.</p>
 
-        <h2>5. Notifications</h2>
-        <p>Threshold alerts are off until you turn them on. When enabled, macOS asks for your permission, and the alerts are generated on your Mac by the App when a limit crosses the level you set. They are local notifications and are not delivered through any server of ours.</p>
+        <h2>6. Notifications</h2>
+        <p>Threshold alerts are off until you turn them on, and your device then asks for permission. The App creates them on your device. They do not pass through any server of ours. When your Mac updates the record in your private iCloud, Apple's push service tells your iPhone that something changed.</p>
 
-        <h2>6. Free trial and Full Unlock</h2>
-        <p>UsagePro includes a free 7-day trial. After the trial the App locks until you buy Full Unlock, a one-time in-app purchase processed by Apple through the Mac App Store. All payment processing is handled by Apple. CarbonCode does not receive, process, or store your payment card number or any other payment information. For purchase history and billing inquiries, contact Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-
-        <h2>7. Apple platform services</h2>
-        <p>By using any Mac App Store app, Apple may collect certain usage and diagnostic data as described in Apple's Privacy Policy. This is governed by Apple, not CarbonCode. You can review and manage Apple's data collection in <strong>System Settings → Privacy &amp; Security → Analytics &amp; Improvements</strong>.</p>
+        <h2>7. Free trial and Full Unlock</h2>
+        <p>UsagePro includes a free 7-day trial. After the trial the App locks until you buy Full Unlock, a one-time in-app purchase processed by Apple through the App Store. CarbonCode does not receive, process, or store your payment card number or any other payment information. For purchase history and billing inquiries, contact Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
 
         <h2>8. Third-party services</h2>
-        <p>UsagePro does not integrate any third-party analytics, advertising, social media, or crash-reporting SDKs, and it uses no third-party code libraries. The only servers the App itself contacts are claude.ai, operated by Anthropic, and Apple's, for purchases.</p>
-        <p>claude.ai receives your session cookie and the requests described in section 3.2, just as it does when you use claude.ai in a browser. The sign-in page belongs to claude.ai, and anything it loads or asks you to do, including any single sign-on provider you choose, is governed by Anthropic and that provider. How Anthropic handles your data is set out in Anthropic's privacy policy, not this one.</p>
+        <p>The App uses no third-party code libraries and no analytics, advertising, social media, or crash-reporting SDKs. The only servers it contacts are Apple's, for purchases and for your private iCloud. Apple may also collect usage and diagnostic data from your device under its own Privacy Policy, which you can manage in your device's Privacy &amp; Security settings.</p>
+        <p>The coding tool that reports your limits is a separate product. What it sends to its maker is governed by that company's privacy policy, not this one.</p>
 
         <h2>9. Data retention and deletion</h2>
         <ul>
-            <li><strong>Sign out.</strong> Settings → Account → Sign Out deletes the session cookie from the Keychain and clears claude.ai's cookies from the App's web view. Cookies from other sites, and any site data the web view stored, stay in the App's sandbox container until you delete it (see the next item). Sign out before you delete the App, because macOS does not remove Keychain items when an app is deleted.</li>
-            <li><strong>History and web view data.</strong> Your usage history and the sign-in web view's data stay on your Mac until you remove them. To erase them, quit and delete the App, then delete the App's sandbox container folder, <code style="overflow-wrap:anywhere">~/Library/Containers/com.carboncode.claudeusagepro</code>. macOS does not always remove that folder when you delete an app.</li>
-            <li><strong>Trial start date and purchase marker.</strong> Both stay in the Keychain after the App is deleted. The trial start date is kept by design, so that a reinstall does not restart the trial. The purchase marker is re-checked against the App Store when the App runs.</li>
-            <li><strong>Our side.</strong> Because we do not collect data, we have nothing to retain or delete on our end.</li>
+            <li><strong>The connection to your coding tool.</strong> Run the undo command shown in the App (Settings → Connection → Show setup steps → Undo setup). It removes the status line command, restores your previous one if you had one, and deletes the App's folder in <code>~/.claude</code>. The backup of your settings, <code style="overflow-wrap:anywhere">~/.claude/settings.json.usagepro-backup</code>, stays, and you can delete it. Do this before you delete the App.</li>
+            <li><strong>History and caches.</strong> On the Mac, quit and delete the App, then delete the folder <code style="overflow-wrap:anywhere">~/Library/Containers/com.carboncode.claudeusagepro</code>, because macOS does not always remove it. On the iPhone, deleting the App deletes them.</li>
+            <li><strong>The iCloud record.</strong> It stays in your private iCloud until you delete it. Turning the switch off stops new writes but does not remove the last one. You can delete it in your Apple Account settings, under iCloud storage.</li>
+            <li><strong>Trial start date and purchase marker.</strong> Both can stay in the Keychain after the App is deleted. The trial start date is kept by design, so that a reinstall does not restart the trial.</li>
+            <li><strong>Our side.</strong> We have nothing to retain or delete.</li>
         </ul>
 
-        <h2>10. Data security</h2>
-        <p>Your session cookie is protected by the macOS Keychain. The App runs in the macOS App Sandbox with outgoing network connections as its only network permission, and it talks to claude.ai over HTTPS. Your history stays on your Mac and is subject to macOS security features, including FileVault disk encryption if you have it enabled. We recommend keeping your Mac and macOS up to date.</p>
+        <h2>10. Earlier versions (Mac 1.1 and earlier, iPhone 1.0)</h2>
+        <p>Earlier versions asked you to sign in to claude.ai inside the App. If you still use one:</p>
+        <ul>
+            <li>The App keeps the session cookie from that sign-in in the Keychain and sends it only to claude.ai, to request your organizations, limits, reset times, spend and credit balance. It does not access your conversations through claude.ai.</li>
+            <li>The sign-in window keeps cookies and site data in the App's sandbox container, like a browser.</li>
+            <li>None of it is sent to CarbonCode.</li>
+        </ul>
+        <p>The first time you open version 1.1.1 on the Mac or 1.0.1 on the iPhone, the App deletes the saved session, the selected organization, and the sign-in window's cookies and site data. It does not use them again.</p>
 
-        <h2>11. Children</h2>
-        <p>UsagePro is a utility for people who use a Claude subscription and is not directed at children. We do not knowingly collect personal information from anyone under 13. If you believe a child under 13 has provided us personal information, contact us and we will address it promptly.</p>
+        <h2>11. Data security</h2>
+        <p>The App runs in Apple's App Sandbox. On the Mac, its access to the <code>~/.claude</code> folder is read-only. Your data is also covered by your device's own protection, such as FileVault on the Mac or your iPhone passcode. We recommend keeping your devices up to date.</p>
 
-        <h2>12. Your rights</h2>
-        <p>Since we do not collect or store personal data, there is no data for us to access, correct, or delete on your behalf. If you have questions about data Apple holds, refer to Apple's privacy request process at <a href="https://privacy.apple.com">privacy.apple.com</a>. For data Anthropic holds about your Claude account, contact Anthropic.</p>
+        <h2>12. Children</h2>
+        <p>UsagePro is a utility for people who use AI coding tools and is not directed at children. We do not knowingly collect personal information from anyone under 13. If you believe a child under 13 has provided us personal information, contact us and we will address it promptly.</p>
 
-        <h2>13. Changes to this policy</h2>
+        <h2>13. Your rights</h2>
+        <p>Since we do not collect or store personal data, there is no data for us to access, correct, or delete on your behalf. For data Apple holds, see <a href="https://privacy.apple.com">privacy.apple.com</a>.</p>
+
+        <h2>14. Changes to this policy</h2>
         <p>We may update this Privacy Policy from time to time. The "Last updated" date at the top reflects the most recent revision. Continued use of the App after an update constitutes acceptance of the revised policy.</p>
 
-        <h2>14. Contact</h2>
+        <h2>15. Contact</h2>
         <p>CarbonCode — Tomas Ramirez (sole proprietor)<br>
         Email: <a href="mailto:support.usagepro@carboncode.app">support.usagepro@carboncode.app</a></p>
+        <p class="fine">UsagePro is an independent app. It is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Code are trademarks of Anthropic, PBC, named here only to say what the App reads.</p>
     </main>
 
 <!-- @footer -->
@@ -122,7 +135,7 @@
             <h2>Apps</h2>
             <ul>
                 <li><a href="/formulapulse/">FormulaPulse</a></li>
-                <li><a href="/usagepro/">UsagePro for Claude</a></li>
+                <li><a href="/usagepro/">UsagePro</a></li>
                 <li><a href="/utcal/">UTCal</a></li>
                 <li><a href="/darkroom/">DarkRoom</a></li>
                 <li><a href="/focallaw/">FocalLaw</a></li>

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Support — UsagePro for Claude</title>
-    <meta name="description" content="Support and FAQ for UsagePro for Claude: sign-in problems, multiple organizations, History, restoring your purchase, the menu bar item, and the free trial.">
+    <title>Support — UsagePro</title>
+    <meta name="description" content="Support and FAQ for UsagePro on Mac and iPhone: supported tool and plans, setup and undo, iPhone updates, History, restoring your purchase, and the free trial.">
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="stylesheet" href="/assets/style.css?v=7">
 </head>
@@ -24,8 +24,8 @@
 </header>
 <!-- /@header -->
 <!-- @appbar usagepro -->
-<nav class="app-bar" aria-label="UsagePro for Claude">
-    <a class="app-bar-name" href="/usagepro/">UsagePro for Claude</a>
+<nav class="app-bar" aria-label="UsagePro">
+    <a class="app-bar-name" href="/usagepro/">UsagePro</a>
     <a href="/usagepro/privacy.html">Privacy</a>
     <a href="/usagepro/terms.html">Terms</a>
     <a href="/usagepro/support.html" aria-current="page">Support</a>
@@ -34,52 +34,98 @@
 
     <main id="main" class="wrap">
         <h1>Support</h1>
-        <p class="muted">UsagePro for Claude</p>
+        <p class="muted">UsagePro for Mac and iPhone</p>
 
         <div class="card">
             <h3>Get in touch</h3>
-            <p>The fastest way to reach us is email. Please include your Mac model, your macOS version, the App version (shown in the About window), and a description of what you were doing. It helps us diagnose problems quickly.</p>
-            <p>Never send your password or your claude.ai session cookie. We don't need either one.</p>
+            <p>The fastest way to reach us is email. Please include your Mac or iPhone model, your system version, the App version (on the Mac it is in the About window), and a description of what you were doing. It helps us diagnose problems quickly.</p>
+            <p>Never send a password or your <code style="overflow-wrap:anywhere">~/.claude</code> folder. We don't need either one.</p>
             <p><strong>Email:</strong> <a href="mailto:support.usagepro@carboncode.app">support.usagepro@carboncode.app</a></p>
         </div>
 
-        <h2>App on the Mac App Store</h2>
-        <p><a href="https://apps.apple.com/app/id6817198315">View UsagePro for Claude on the Mac App Store →</a></p>
+        <h2>App on the App Store</h2>
+        <p><a href="https://apps.apple.com/app/id6817198315">View UsagePro on the App Store →</a></p>
 
-        <h2>Common questions</h2>
+        <h2 id="works-with">What UsagePro works with</h2>
+        <p>UsagePro 1.1.1 for Mac reads the limits that <strong>Claude Code</strong>, Anthropic's command-line coding tool, reports on your Mac. You need:</p>
+        <ul>
+            <li>Claude Code used in Terminal on the same Mac, signed in with a <strong>Claude Pro, Max or Ultra</strong> plan. Those plans report a session limit and a weekly limit.</li>
+            <li>macOS 14 or later.</li>
+        </ul>
+        <p>It does not work with API-key billing, because that has no session or weekly limit to report. Other plans may not report these limits either. If you use Claude only in a browser or a chat app, UsagePro has nothing to read.</p>
+        <p>Not sure? Try the App with sample data, then use the 7-day trial to check that your own limits appear before you buy.</p>
+        <p class="fine">UsagePro is an independent app from CarbonCode. It is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Code are trademarks of Anthropic, PBC.</p>
 
-        <h3>Is UsagePro affiliated with Anthropic?</h3>
-        <p>No. UsagePro for Claude is an independent app from CarbonCode. It is not affiliated with or endorsed by Anthropic. Claude is a trademark of Anthropic, PBC.</p>
+        <h2>Setup</h2>
 
-        <h2>Sign-in and accounts</h2>
-
-        <h3>The sign-in window keeps coming back</h3>
-        <p>If claude.ai rejects the session UsagePro saved (an HTTP 401, which happens when a session expires or you sign out of claude.ai elsewhere), the App clears its stored session and shows the sign-in window again. Signing in again is normally all it takes, and the App carries on where it left off.</p>
-        <p>If it loops, meaning the sign-in window returns right after you sign in:</p>
+        <h3>How do I set it up?</h3>
         <ol style="padding-left:22px;">
-            <li>Open Settings → Account → Sign Out, quit UsagePro with ⌘Q, reopen it, and sign in again.</li>
-            <li>Check that you can use claude.ai in your browser with the same account.</li>
-            <li>Check that the account has a Claude subscription. If none of your organizations has one, UsagePro shows "No Claude subscription found."</li>
+            <li>Open UsagePro on your Mac, choose Set up, and copy the command it shows.</li>
+            <li>Paste it into Terminal and press Return.</li>
+            <li>Use Claude Code as usual. Your limits appear after its next reply.</li>
         </ol>
-        <p>Still stuck? Email us with your macOS version and App version.</p>
+        <p>The command adds a status line, a documented Claude Code setting, to <code style="overflow-wrap:anywhere">~/.claude/settings.json</code> and keeps a backup next to it. If you already have a status line, it keeps working. If the settings file contains something the script does not understand, it changes nothing and tells you what to add by hand.</p>
 
-        <h3>I belong to more than one organization</h3>
-        <p>If more than one of your organizations has a Claude subscription, UsagePro asks which one to monitor after you sign in. If only one qualifies, it picks that one without asking. To choose a different one later, open Settings → Account → Switch Organization…</p>
+        <h3>I ran the command and nothing appears</h3>
+        <ul>
+            <li>Send a message in Claude Code and wait for the reply. The limits are reported only after the first reply of a session.</li>
+            <li>Claude Code runs a status line only in folders you have trusted. If it asks whether you trust the folder, answer that first.</li>
+            <li>A project can have its own status line in its <code style="overflow-wrap:anywhere">.claude/settings.json</code>, which replaces yours in that folder. Try another folder.</li>
+            <li>Check that Claude Code is signed in with a Pro, Max or Ultra plan and not with an API key.</li>
+            <li>Update Claude Code. Older versions do not report limits.</li>
+        </ul>
+        <p>Until your limits appear you can choose Not now and use the rest of the App.</p>
+
+        <h3>Why does it say "Updated 2 h ago"?</h3>
+        <p>The numbers change only when Claude Code replies on this Mac. UsagePro shows how old the last reading is. Use from another computer, a browser or a phone counts toward the same limits, and shows up here after your next reply on this Mac.</p>
+
+        <h3>What does "Reset pending" mean?</h3>
+        <p>The window that number belongs to has already reset. The new number appears the next time you use Claude Code.</p>
+
+        <h3 id="undo">How do I undo the setup?</h3>
+        <p>On the Mac, open Settings → Connection → Show setup steps, open Undo setup, and run the command it shows in Terminal. It restores the status line you had before. If the App is in your Applications folder, the command is:</p>
+        <p><code style="overflow-wrap:anywhere">sh '/Applications/UsagePro.app/Contents/Resources/usagepro-remove.sh'</code></p>
+        <p>Do this before you delete the App. If you already deleted it, open <code style="overflow-wrap:anywhere">~/.claude/settings.json</code>, remove the <code style="overflow-wrap:anywhere">statusLine</code> entry that mentions <code style="overflow-wrap:anywhere">usagepro</code>, and delete the folder <code style="overflow-wrap:anywhere">~/.claude/usagepro</code>. Your iPhone keeps showing the last numbers it received.</p>
+
+        <h2>Changes in 1.1.1 (Mac) and 1.0.1 (iPhone)</h2>
+
+        <h3>Where did the sign-in go?</h3>
+        <p>UsagePro no longer has one. The first time you open the new version it deletes the session the old one saved, and you run the setup command once. Your history, settings and Full Unlock carry over.</p>
+
+        <h3>Why are per-model limits, spend and credits gone?</h3>
+        <p>They came from the sign-in. The limits your coding tool reports are the session and the week, so those are what UsagePro shows. Older history stays in your charts.</p>
+
+        <h2>iPhone</h2>
+
+        <h3>What does the iPhone app need?</h3>
+        <p>It mirrors UsagePro on your Mac. You need UsagePro set up and running on a Mac, version 1.1.1 or later, with both devices signed in to the same iCloud account.</p>
+
+        <h3>My iPhone shows no weekly limit, or old numbers</h3>
+        <ul>
+            <li>Update UsagePro on the Mac to 1.1.1 or later. Earlier Mac versions send only the session percentage.</li>
+            <li>On the Mac, check that Settings → iPhone → "Update my iPhone through iCloud" is on. On the iPhone, check "Update from my Mac".</li>
+            <li>Check that both devices use the same iCloud account.</li>
+            <li>Open the iPhone app. It fetches the newest numbers right away. In the background, iOS decides how soon updates arrive.</li>
+        </ul>
+
+        <h2>Sample data</h2>
 
         <h3>What is "Explore with sample data"?</h3>
-        <p>The sign-in window has an "Explore with sample data" button. It runs the whole App on generated sample numbers so you can look around before signing in. Everything in that mode is labelled "Sample data", nothing is sent anywhere, and nothing is saved. Click "Exit demo" to go back to the sign-in window. Your real history is not touched.</p>
+        <p>It runs the whole App on made-up numbers so you can look around before you set anything up. A banner says "Sample data, not your usage", nothing is sent anywhere, and nothing is saved. Click Exit demo to leave. Your real history is not touched.</p>
 
-        <h2>History and data</h2>
+        <h2>History, Activity and data</h2>
 
         <h3>History says "Collecting data"</h3>
-        <p>That is expected on day one. claude.ai only reports your current usage, not your past usage, so there is nothing to backfill. UsagePro builds History by saving a snapshot on your Mac each time it refreshes, so the charts start empty and fill in over time.</p>
-        <p>It records only while the App is running, so expect gaps when UsagePro is quit or your Mac is asleep. Turning on Launch at login in Settings → General keeps the record more continuous.</p>
+        <p>That is expected on day one. Only your current usage is reported, not your past usage, so there is nothing to backfill. The charts fill in as you work. UsagePro records only while it is running. Turning on Launch at login in Settings → General keeps the record more continuous.</p>
+
+        <h3>What does the Activity tab read?</h3>
+        <p>The session logs Claude Code keeps in <code style="overflow-wrap:anywhere">~/.claude/projects</code> on your Mac. UsagePro counts sessions, messages and tokens from them. It never writes to that folder, and it does not store or send any message text.</p>
 
         <h3>Does UsagePro send my usage to you?</h3>
-        <p>No. Your history is a local database on your Mac. There is no account with CarbonCode, no analytics, and no CarbonCode servers. The <a href="privacy.html">Privacy Policy</a> has the details.</p>
+        <p>No. There is no account with CarbonCode, no analytics, and no CarbonCode servers. The <a href="privacy.html">Privacy Policy</a> has the details.</p>
 
         <h3>How do I remove my data?</h3>
-        <p>Open Settings → Account → Sign Out first. That deletes the saved session from your Keychain and clears the claude.ai cookies. Then quit and delete the App. To remove the local history and the sign-in window's stored data as well, delete the folder <code style="overflow-wrap:anywhere">~/Library/Containers/com.carboncode.claudeusagepro</code>, because macOS does not always remove it for you.</p>
+        <p><a href="#undo">Undo the setup</a> first. Then quit and delete the App, and delete the folder <code style="overflow-wrap:anywhere">~/Library/Containers/com.carboncode.claudeusagepro</code>, because macOS does not always remove it for you. The <a href="privacy.html">Privacy Policy</a> explains how to remove the iCloud record.</p>
 
         <h2>Menu bar and Dock</h2>
 
@@ -92,24 +138,19 @@
         <p>The first time you open UsagePro it explains the trial and the price, then you choose Start free trial or Unlock now. The trial lasts 7 days from that moment with everything unlocked. You don't need payment details to start it.</p>
 
         <h3>What happens when the trial ends?</h3>
-        <p>The whole App locks: the dashboard, the menu bar figures, history, and alerts stop until you buy Full Unlock. Nothing is deleted. Your sign-in and your history are still there, and the App picks up when you unlock.</p>
+        <p>The whole App locks until you buy Full Unlock. Nothing is deleted. Your history is still there, and the App picks up when you unlock.</p>
 
         <h3>Does reinstalling restart the trial?</h3>
         <p>No. The trial start date is stored in your Keychain, so deleting and reinstalling the App does not reset the clock.</p>
 
         <h3>What does Full Unlock cost?</h3>
-        <p>$2.99, once. It is a one-time purchase through the Mac App Store, not a subscription. The price may vary by storefront, and the price shown when you buy is the one that applies.</p>
+        <p>$2.99, once, for both Mac and iPhone. It is a one-time purchase through the App Store, not a subscription. The price may vary by storefront, and the price shown when you buy is the one that applies.</p>
 
         <h3>How do I restore my purchase?</h3>
-        <p>Open Settings → Account → Restore Purchases, or use Restore Purchases on the unlock screen. Make sure you are signed in to the App Store with the same Apple ID you used to buy Full Unlock.</p>
+        <p>Open Settings → Account → Restore Purchases, or use Restore Purchases on the unlock screen. Make sure you are signed in to the App Store with the same Apple Account you used to buy Full Unlock.</p>
 
         <h3>Can I get a refund?</h3>
-        <p>Apple handles refunds for Mac App Store purchases, and we can't issue them directly. Submit a request at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-
-        <h2>When something breaks</h2>
-
-        <h3>UsagePro shows errors or stopped updating</h3>
-        <p>UsagePro reads your usage from interfaces that claude.ai's own web app uses. Anthropic doesn't document those interfaces and can change them without notice. If that happens, the App may show errors or stop updating until it is updated. Email us with what you see and your App version so we can look into it.</p>
+        <p>Apple handles refunds for App Store purchases, and we can't issue them directly. Submit a request at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
 
         <h2>Legal</h2>
         <ul>
@@ -130,7 +171,7 @@
             <h2>Apps</h2>
             <ul>
                 <li><a href="/formulapulse/">FormulaPulse</a></li>
-                <li><a href="/usagepro/">UsagePro for Claude</a></li>
+                <li><a href="/usagepro/">UsagePro</a></li>
                 <li><a href="/utcal/">UTCal</a></li>
                 <li><a href="/darkroom/">DarkRoom</a></li>
                 <li><a href="/focallaw/">FocalLaw</a></li>

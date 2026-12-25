@@ -12,7 +12,7 @@ A one-person mobile studio building focused, well-crafted apps for iPhone and Ap
 
 - **UTCal** — Calibration tool for UT and PAUT inspectors. Live on the App Store. App Store URL: https://apps.apple.com/us/app/utcal/id6762418371
 - **FormulaPulse** — Formula 1 companion for race weekends. Live on the App Store (id6762660256), version 2.0 since 2026-10-15. 2.0's headline feature is **Pit Wall**, a Pro race assistant that writes its answers with Claude (Anthropic); always disclose that wherever Pit Wall is described. Pro: $2.99/mo with a 7-day trial, $24.99/yr with no trial. Session Replay was retired in 2.0; don't mention it. Screens: `assets/screens/fp2-*.jpg`.
-- **UsagePro for Claude** — macOS menu bar + Dock app showing Claude.ai usage limits. Pages at `/usagepro/` (index, privacy, terms, support). Live on the Mac App Store since 2026-10-10: https://apps.apple.com/us/app/usagepro-for-claude/id6817198315?mt=12 . Free download, 7-day trial, then $2.99 one-time Full Unlock. Support: support.usagepro@carboncode.app. Independent, not affiliated with Anthropic; never imply otherwise.
+- **UsagePro** — AI usage monitor: macOS menu bar + Dock app, with an iPhone app that mirrors it. Pages at `/usagepro/` (index, privacy, terms, support). Live since 2026-10-10: https://apps.apple.com/app/id6817198315 . Free download, 7-day trial, then $2.99 one-time Full Unlock (covers both). Support: support.usagepro@carboncode.app. Renamed 2026-12-25 after an App Review 4.1 notice: never put a third-party name in the app's name, headings or images. Name the supported tool only descriptively, on the support and privacy pages, with the "not affiliated" line.
 - **DarkRoom** — Gamma radiography toolkit (iPhone + Apple Watch). Pages at `/darkroom/`. Coming soon.
 - **FocalLaw** — Phased array (PAUT) scan plans and data review for weld inspection, Mac (Apple silicon) + iPad. Pages at `/focallaw/` (index, privacy, terms, support). Coming soon. Free download, one 14-day trial, then one-time purchases: Data Review $74.99, Scan Plan Builder $74.99, Complete $119.99, Upgrade to Complete $44.99. Support: support.focallaw@carboncode.app. Sizing is by hand only (Peak, Start, End, Top, Bottom): never claim auto sizing, auto-find or grading. Evident, OmniScan and OmniPC are named only descriptively, as "trademarks of their respective owners" (Evident's inspection business became part of Wabtec in 2025); FocalLaw is not affiliated with Evident or Wabtec. User-facing units are inches.
 
@@ -67,8 +67,8 @@ The same approach now goes into website rebuilds for small
 businesses: sites shaped around how the business actually runs,
 with features like class scheduling and online sign-up built to order.
 
-Current apps: FormulaPulse (F1 companion), UsagePro for Claude
-(Claude usage monitor for Mac) and UTCal (NDT calibration), all
+Current apps: FormulaPulse (F1 companion), UsagePro
+(AI usage monitor for Mac and iPhone) and UTCal (NDT calibration), all
 available now, with DarkRoom (gamma radiography toolkit) coming soon.
 ```
 

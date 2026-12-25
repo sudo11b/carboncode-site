@@ -27,7 +27,7 @@ NAV = [("apps", "/#apps", "Apps"), ("websites", "/websites/", "Websites"), ("abo
 APPS = {
     "utcal": "UTCal",
     "formulapulse": "FormulaPulse",
-    "usagepro": "UsagePro for Claude",
+    "usagepro": "UsagePro",
     "grokusagepro": "UsagePro for Grok",
     "darkroom": "DarkRoom",
     "focallaw": "FocalLaw",
@@ -78,7 +78,7 @@ FOOTER = "\n".join([
     '            <h2>Apps</h2>',
     '            <ul>',
     '                <li><a href="/formulapulse/">FormulaPulse</a></li>',
-    '                <li><a href="/usagepro/">UsagePro for Claude</a></li>',
+    '                <li><a href="/usagepro/">UsagePro</a></li>',
     '                <li><a href="/utcal/">UTCal</a></li>',
     '                <li><a href="/darkroom/">DarkRoom</a></li>',
     '                <li><a href="/focallaw/">FocalLaw</a></li>',
